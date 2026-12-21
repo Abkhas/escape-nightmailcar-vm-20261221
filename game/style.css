@@ -1,0 +1,6 @@
+/* THE NIGHT MAIL CAR — page shell: one room, one frame, no chrome. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b0e18;color:#f3e9d2;font-family:Georgia,'Times New Roman',serif}
+#stage{min-height:100vh;display:grid;place-items:center;background:radial-gradient(1200px 700px at 50% 38%,#1b2340 0%,#0b0e18 68%)}
+#room{width:100vw;height:100vh;display:block;cursor:pointer;box-shadow:0 24px 80px rgba(0,0,0,.65);border-radius:6px}
+#fallback{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
