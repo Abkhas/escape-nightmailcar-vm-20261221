@@ -288,7 +288,7 @@ function hud(c, s, calm) {
   // Headline + giant loss counter.
   c.fillStyle = 'rgba(8,10,20,.92)'; c.fillRect(0, 0, W, 64);
   text(c, 'BRAKE ON THE SWAY, OR MISS THE LAST STATION.', 26, 33, 30, INK);
-  text(c, 'THE NIGHT MAIL CAR', 26, 56, 13, AMBER);
+  text(c, 'FOUR STATIONS TO THE BRIDGE · CONDUCTOR WREN', 26, 56, 13, AMBER);
   text(c, String(Math.max(0, s.stations)), 906, 30, 52, s.stations <= 1 ? RED : AMBER, 'center');
   text(c, 'STATIONS', 906, 56, 14, DIM, 'center');
   // Message line.
